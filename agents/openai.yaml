@@ -1,0 +1,4 @@
+interface:
+  display_name: "多会话协作"
+  short_description: "为项目建立主会话与任务会话分工，约定写入范围、交接和验收方式"
+  default_prompt: "用 $multi-session 在当前项目启用多会话协作。这个会话做主会话，沿用项目已有的规则和目录。"
